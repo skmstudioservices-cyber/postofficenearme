@@ -1,0 +1,69 @@
+{
+  "origin": "https://postofficenearme.pages.dev",
+  "siteName": "Post Offices Near Me",
+  "slug": "india-post-office-services-guide",
+  "categoryLabel": "post office",
+  "kicker": "India Post services",
+  "title": "Post Office Services in India: Speed Post, Tracking, Savings and Visit Checklist",
+  "description": "Find a post office and prepare for common India Post services, including mail booking, tracking, savings services and document checks.",
+  "intro": "A post office directory helps you locate a branch, but not every branch offers every service. Before travelling, check the official India Post channel for the service, opening information, booking requirements and tracking options.",
+  "guideCardTitle": "Post office guide: services, tracking and documents",
+  "guideCardDescription": "Check branch services and prepare for Speed Post, mail, savings and other counter visits.",
+  "sections": [
+    {
+      "heading": "Identify the service before choosing a branch",
+      "body": "Mail booking, Speed Post, registered post, parcel services, postal savings and other counter services may be available at different types of offices. A delivery office, sub post office and head post office can have different facilities. Check the branch details or contact the office if you need a particular counter service.",
+      "points": [
+        "Confirm whether the branch accepts the service you need.",
+        "Check packing, size, weight and prohibited-item rules before sending a parcel.",
+        "Keep the recipient's complete address and PIN code ready.",
+        "Ask for the booking receipt and tracking reference."
+      ]
+    },
+    {
+      "heading": "Track mail using the official service",
+      "body": "Use the official India Post tracking service with the consignment number printed on the receipt. Tracking events can take time to appear after booking or transit scans. If a shipment is delayed, retain the receipt and use the official complaint or customer support process rather than relying on messages from unknown callers.",
+      "points": [
+        "Enter the tracking number on the official India Post website.",
+        "Keep the receipt until delivery is confirmed.",
+        "Do not share OTPs or payment details with callers claiming to release a parcel.",
+        "For a complaint, use the official grievance channel and reference number."
+      ]
+    },
+    {
+      "heading": "Prepare for counter visits and savings services",
+      "body": "For postal savings or account-related services, requirements depend on the product and account type. Check the official product information and branch instructions before visiting. Carry the documents requested for that transaction and keep original identity documents secure; never disclose account passwords or OTPs to another person.",
+      "points": [
+        "Check the service-specific document list before travelling.",
+        "Confirm whether the branch handles the account or certificate service.",
+        "Ask about current forms, fees and nomination requirements through official channels.",
+        "Keep transaction receipts and account records safely."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I track Speed Post online?",
+      "a": "Yes. Use the official India Post Track and Trace service with the consignment number on your booking receipt. Scans may take time to appear."
+    },
+    {
+      "q": "Do all post offices offer the same services?",
+      "a": "No. Facilities differ by branch type and location. Confirm the service with the specific office before travelling."
+    },
+    {
+      "q": "What should I bring to send a parcel?",
+      "a": "Prepare the full address and PIN code, package details and any required declaration. Check the current size, weight and prohibited-item rules with India Post."
+    },
+    {
+      "q": "How do I complain about delayed mail?",
+      "a": "Keep the receipt and tracking number and use the official India Post complaint channel. Do not pay unofficial callers who claim they can release or locate a parcel."
+    }
+  ],
+  "sources": [
+    {
+      "label": "India Post",
+      "url": "https://www.indiapost.gov.in/",
+      "note": "Official service information, branch lookup and tracking."
+    }
+  ]
+}
