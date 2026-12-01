@@ -65,5 +65,66 @@
       "url": "https://www.indiapost.gov.in/",
       "note": "Official service information, branch lookup and tracking."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "india-post-office-parcels-tracking-and-service-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "post office",
+      "title": "India Post Office Services: Parcels, Tracking, Documents and Visit Preparation",
+      "description": "A practical guide to preparing for an India Post visit, choosing the right parcel service, checking tracking and keeping proof of postage.",
+      "intro": "A post-office map listing helps you locate a branch, but it does not confirm that a particular counter or service is available there. Check the official India Post service information, prepare the address and documents, and keep the receipt or tracking number.",
+      "sections": [
+        {
+          "heading": "Choose the right service for the item",
+          "body": "Postal services differ by item type, destination, speed, tracking and proof of delivery. Check the current service options and restrictions before packing. Some items may require special declarations or may not be accepted through a particular service. Use the official India Post source for current terms.",
+          "points": [
+            "Confirm the service type, destination and delivery options.",
+            "Check packaging, size, weight and restricted-item rules.",
+            "Ask about tracking and proof-of-delivery options."
+          ]
+        },
+        {
+          "heading": "Prepare the address and documents",
+          "body": "Write the recipient's name, full postal address, PIN code and a usable contact number clearly. Keep your own return address and any forms or identification required for the service. For official or financial services, confirm the documents needed through India Post rather than relying on a general checklist.",
+          "points": [
+            "Verify the recipient's PIN code and complete address.",
+            "Pack and label the item securely and legibly.",
+            "Check current documentation requirements for the service."
+          ]
+        },
+        {
+          "heading": "Keep proof and track the article",
+          "body": "Retain the booking receipt, article number and any declaration or payment record. Use the official tracking service and contact India Post through its published channels if the tracking record appears inconsistent or delivery is delayed. Do not share one-time codes or banking credentials with unsolicited callers.",
+          "points": [
+            "Keep the receipt and tracking number until delivery is confirmed.",
+            "Use the official India Post tracking channel.",
+            "Raise service issues through published customer-support channels."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can every post office provide every India Post service?",
+          "a": "No. Services vary by branch and counter. Confirm the specific service with the branch or official India Post information."
+        },
+        {
+          "q": "What details are important on a parcel address?",
+          "a": "Use the recipient's name, full address, PIN code and a contact number, and check the address before booking."
+        },
+        {
+          "q": "Where should I track a postal article?",
+          "a": "Use the official India Post website and keep the booking receipt and article number for reference."
+        }
+      ],
+      "sources": [
+        {
+          "label": "India Post",
+          "url": "https://www.indiapost.gov.in/",
+          "note": "Official postal services, tracking and branch information."
+        }
+      ]
+    }
   ]
 }
